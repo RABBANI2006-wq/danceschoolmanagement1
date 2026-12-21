@@ -1,0 +1,6 @@
+.hero { min-height: 88vh; display: flex; align-items: center; background-size: cover; background-position: center; color: #fff; }
+.page-hero { min-height: 40vh; display: flex; align-items: center; background-size: cover; background-position: center; color: #fff; }
+.card-img { height: 220px; object-fit: cover; width: 100%; }
+.grad-text { background: linear-gradient(90deg, #ff80ab, #b388ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.fade-in { animation: fadeUp .8s ease both; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
